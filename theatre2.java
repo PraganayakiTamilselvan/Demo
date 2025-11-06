@@ -1,0 +1,25 @@
+package interfa;
+
+public class theatre2 implements Tamil
+{
+
+	@Override
+	public void Three() {
+		// TODO Auto-generated method stub
+		System.out.println("Three Ticket price : 320");
+	}
+
+	@Override
+	public void sms() {
+		// TODO Auto-generated method stub
+		System.out.println("sms Ticket price:230");
+	}
+
+
+	public static void main(String[] args) {
+		Tamil t = new theatre2();
+		t.sms();
+		t.Three();
+	}
+
+}
